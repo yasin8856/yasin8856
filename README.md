@@ -2,13 +2,11 @@
 <h1 align="center">Hi 👋, I'm Yasin Şen</h1>
 <h3 align="center">A computer engineering student from Turkey</h3>
 
-- 🔭 I’m currently working on **Python**
+- 🔭 I’m currently working on **Computer Network**
 
-- 🌱 I’m currently learning **Artificial intelligence**
+- 🌱 I’m currently learning **Cyber Security**
 
-- 👯 I’m looking to collaborate on **EcoDrive AI project**
-
-- 📫 How to reach me **yasinsenyasinsen@gmailçcom**
+- 📫 How to reach me **yasinsenyasinsen@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
