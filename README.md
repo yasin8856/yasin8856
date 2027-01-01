@@ -1,12 +1,8 @@
 
 <h1 align="center">Hi 👋, I'm Yasin Şen</h1>
-<h3 align="center">A computer engineering student from Turkey</h3>
 
-- 🔭 I’m currently working on **Computer Network**
-
-- 🌱 I’m currently learning **Cyber Security**
-
-- 📫 How to reach me **yasinsenyasinsen@gmail.com**
+Computer engineering student working in network and security at Albaraka Türk. Interested in network security and cybersecurity.
+📫 How to reach me **yasinsenyasinsen@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
