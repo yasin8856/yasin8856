@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Yasin Şen</h1>
 
-Computer engineering student working in network and security at Albaraka Türk. Interested in network security and cybersecurity.
+Computer engineering student working in network and security at Albaraka Türk. Interested in network security and cybersecurity.<br>
 📫 How to reach me **yasinsenyasinsen@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
